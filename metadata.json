@@ -1,0 +1,6 @@
+{
+  "name": "ดูดวงเป๊ะเวอร์",
+  "description": "แอปดูดวงส่วนบุคคลสไตล์เพื่อนสาวที่รู้ใจ พูดตรงแต่หวังดี ดีไซน์ Modern Mystic สวยทันสมัย พรีเมียม และน่าเชื่อถือ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

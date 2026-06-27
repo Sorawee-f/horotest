@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Prompt', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: linear-gradient(135deg, #fdf4ff 0%, #f0fdf4 50%, #eff6ff 100%);
+  color: #334155;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Custom pastel gradients and rounded card aesthetics */
+.pastel-hero-bg {
+  background: radial-gradient(circle at 20% 20%, #fce7f3 0%, #ede9fe 50%, #e0f2fe 100%);
+}
+
+.pastel-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 2px solid rgba(255, 255, 255, 0.95);
+  box-shadow: 0 20px 40px -15px rgba(236, 72, 153, 0.12), 0 10px 20px -10px rgba(139, 92, 246, 0.08);
+}
+
+.pastel-card-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.pastel-card-hover:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 25px 50px -12px rgba(236, 72, 153, 0.18);
+}
+
+.pastel-gradient-text {
+  background: linear-gradient(135deg, #ec4899 0%, #8b5cf6 50%, #3b82f6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
